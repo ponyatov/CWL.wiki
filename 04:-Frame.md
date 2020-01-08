@@ -16,7 +16,7 @@ class Frame:
 
 Multiple frames, grouped together by references in `slot{}` and `nest[]`, form [object (hyper)graph](https://en.wikipedia.org/wiki/Object_graph) which can be viewed as knowledge database supports both object and (hyper)graph approaches in data management and transformations.
 
-To create and modify frame graphs we can use Python as the implementation language, and also can define some DSL which will hide unnecessary syntax glitches.
+To create and modify frame graphs we can use Python as the implementation language, and also can define some [[DSL|08: metaLanguage]] which will hide unnecessary syntax glitches:
 
 ```Python
 print( Frame('Hello') // Frame('World') << Frame('left') >> Frame('right') )
