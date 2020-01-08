@@ -8,3 +8,10 @@ class Frame:
         self.slot = {}
         self.nest = []
 ```
+
+* `type` type/class tag rendered as low-cased class name
+* `val` = value scalar: frame name, string/number
+* `slot` = `slot{}s` = attributes, string-keyed associative array points to other frames
+* `nest` = `nest[]ed` elements, ordered container
+
+Multiple frames, grouped together by references in `slot{}` and `nest[]`, form [object (hyper)graph](https://en.wikipedia.org/wiki/Object_graph) which can be viewed as knowledge database supports both object and (hyper)graph approaches in data management and transformations.
