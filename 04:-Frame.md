@@ -1,6 +1,7 @@
 # 04: `Frame`
 
 ```Python
+class Frame:
     def __init__(self,V):
         # class/type tag
         self.type = self.__class__.__name__.lower()
