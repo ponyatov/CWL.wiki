@@ -1,11 +1,14 @@
 # 04: `Frame`
 
 ```Python
-class Frame:
     def __init__(self,V):
+        # class/type tag
         self.type = self.__class__.__name__.lower()
+        # scalar value: frame name, string/number,..
         self.val  = V
+        # slot{}s = attrbites = string-keyed associative array = dictionary
         self.slot = {}
+        # nest[]ed = ordered container = vector = stack
         self.nest = []
 ```
 
