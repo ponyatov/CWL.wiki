@@ -8,3 +8,7 @@ github: https://github.com/ponyatov/CWL
 * [[01: Books]]
 * [[02: Why Python for CWL bootstrap]]
 * [[03: Generic KR&R|03: Generic KRR]]
+  * [[04: Frame]]
+    * [[05: Operators]]
+    * [[06: Frame Graph Text Dump]]
+* [[08: metaLanguage]]
