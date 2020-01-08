@@ -22,6 +22,10 @@ To create and modify frame graphs we can use Python as the implementation langua
 print( Frame('Hello') // Frame('World') << Frame('left') >> Frame('right') )
 ```
 ```
+<frame:Hello> @7f90c6e09d30
+        right = <frame:right> @7f90c6e09e80
+        frame = <frame:left> @7f90c6e09e10
+        0 : <frame:World> @7f90c6e09da0
 ```
 
 * [[05: Operators]]
