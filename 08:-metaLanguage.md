@@ -70,7 +70,7 @@ def INTERP(SRC):
 <operator:.> @7f642c8aa5f8
 ```
 
-### [[09 System Startup]]
+### [[09: System Startup]]
 
 ```Python
 for infile in sys.argv[1:]:
