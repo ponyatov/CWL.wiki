@@ -11,5 +11,5 @@ github: https://github.com/ponyatov/CWL
   * [[04: Frame]]
     * [[05: Operators]]
     * [[06: Frame Graph Text Dump]]
-* [[08: `metaL`anguage|08: metaLanguage]]
+* [[08: metaLanguage]]
 * [[09: System Startup]]
