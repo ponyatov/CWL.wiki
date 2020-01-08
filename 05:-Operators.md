@@ -4,6 +4,8 @@
 print( Frame('Hello') // Frame('World') << Frame('left') >> Frame('right') )
 ```
 
+[[06: Text Dump]]
+
 ```
 <frame:Hello> @7efc49eb0d68
     frame = <frame:left> @7efc49eb0e48
