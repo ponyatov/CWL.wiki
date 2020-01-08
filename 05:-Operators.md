@@ -4,6 +4,13 @@
 print( Frame('Hello') // Frame('World') << Frame('left') >> Frame('right') )
 ```
 
+```
+<frame:Hello> @7efc49eb0d68
+    frame = <frame:left> @7efc49eb0e48
+    right = <frame:right> @7efc49eb0eb8
+    0 : <frame:World> @7efc49eb0dd8
+```
+
 ```Python
 class Frame:
 
