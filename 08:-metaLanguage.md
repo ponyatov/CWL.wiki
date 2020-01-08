@@ -2,6 +2,13 @@
 
 `metaL` is a special DSL which targets on manipulating frame graphs. Some samples:
 
+```Python
+# file: hello.cwl
+# line comment
+
+Hello // World << left >> right .
+```
+
 ## It is implemented by using [PLY library](https://www.dabeaz.com/ply/)
 
 ```Python
