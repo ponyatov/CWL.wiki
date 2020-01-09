@@ -15,3 +15,6 @@ github: https://github.com/ponyatov/CWL
   * [[0A: Graph Evaluation]]
   * [[0B: Unification Matching]]
 * [[09: System Startup]]
+
+* [[22: Rust support]]
+
