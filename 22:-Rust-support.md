@@ -4,3 +4,7 @@
 * uses LLVM as backend compiler so all large target architectures are supported off the shelf
 * generates compact code small enough to be used on MCU and embedded devices
 * has a powerful type system and memory usage checker which block some set of errors
+
+### `Rust` part of the CWL system includes:
+
+* [[23: bootstrap-1 in Rust]]
