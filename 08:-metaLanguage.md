@@ -6,7 +6,19 @@
 # file: hello.cwl
 # line comment
 
-Hello // World << left >> right .
+Hello // World << left >> right
+```
+
+Unevaluated AST graph:
+
+```
+<operator:>>> @7f1cc5792048
+    0 : <operator:<<> @7f1cc577ce80
+        0 : <operator://> @7f1cc577ccc0
+            0 : <symbol:Hello> @7f1cc577cba8
+            1 : <symbol:World> @7f1cc577cda0
+        1 : <symbol:left> @7f1cc577cf28
+    1 : <symbol:right> @7f1cc5792080
 ```
 
 ## It is implemented by using [PLY library](https://www.dabeaz.com/ply/)
@@ -25,12 +37,12 @@ t_ignore = ' \t\r\n'
 t_ignore_COMMENT = '\#.*'
 
 def t_operator(t):
-    r'(//|<<|>>|\.)'
-    return Operator(t.value)
+    r'(//|<<|>>)'
+    t.value = Operator(t.value) ; return t
 
 def t_symbol(t):
     r'[^ \t\r\n\#]+'
-    return Symbol(t.value)
+    t.value = Symbol(t.value) ; return t
 
 def t_ANY_error(t): raise SyntaxError(t)
 
@@ -40,34 +52,31 @@ lexer = lex.lex()
 ### Parser
 
 ```Python
+precedence = [
+    ('left', 'operator'),
+]
+
+def p_REPL_none(p):
+    ' REPL : '
+def p_REPL_ex(p):
+    ' REPL : REPL ex '
+    print(p[2])
+def p_ex_sym(p):
+    ' ex : symbol '
+    p[0] = p[1]
+def p_ex_op(p):
+    ' ex : ex operator ex '
+    p[0] = p[2] // p[1] // p[3]
+
+def p_error(p): raise SyntaxError(p)
+
+parser = yacc.yacc(write_tables=False,debug=False)
 ```
 
 ### Interpreter
 
 ```Python
-def INTERP(SRC):
-    lexer.input(SRC)
-    while True:
-        token = lexer.token()
-        if not token: break
-        print(token)
-```
-```
-<symbol:Hello> @7f642c5c1080
-
-<operator://> @7f642c8aa630
-
-<symbol:World> @7f642c8aa668
-
-<operator:<<> @7f642c8aa5c0
-
-<symbol:left> @7f642c8aa550
-
-<operator:>>> @7f642c8aa668
-
-<symbol:right> @7f642c8aa6a0
-
-<operator:.> @7f642c8aa5f8
+def INTERP(SRC): parser.parse(SRC)
 ```
 
 ### [[09: System Startup]]
