@@ -86,3 +86,5 @@ for infile in sys.argv[1:]:
     with open(infile) as src:
         INTERP(src.read())
 ```
+
+### [[0A: Graph Evaluation]]
