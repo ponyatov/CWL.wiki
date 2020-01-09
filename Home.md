@@ -17,4 +17,5 @@ github: https://github.com/ponyatov/CWL
 * [[09: System Startup]]
 
 * [[22: Rust support]]
+  * [[23: bootstrap-1 in Rust]]
 
