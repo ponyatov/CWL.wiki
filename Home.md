@@ -4,6 +4,12 @@
 
 github: https://github.com/ponyatov/CWL
 
+<hr>
+
+https://medium.com/@dponyatov/to-find-the-silver-bullet-language-we-first-need-to-explore-the-sb-programming-method-if-not-a-29e1c038f26c
+
+<hr>
+
 * [[00: What are the Problems here]]
 * [[01: Books]]
 * [[02: Why Python for CWL bootstrap]]
