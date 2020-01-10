@@ -19,3 +19,4 @@ github: https://github.com/ponyatov/CWL
 * [[22: Rust support]]
   * [[23: bootstrap-1 in Rust]]
 
+* [[F0: Smalltalk model]]
